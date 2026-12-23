@@ -1,6 +1,6 @@
 <div align="center">
 
-![Animated red and dark header](https://capsule-render.vercel.app/api?type=waving&color=0:05040a,50:740d20,100:ff2e3b&height=190&section=header&text=GITESH%20PATIL&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20DATA%20SCIENCE%20ENGINEER&descAlignY=60&descSize=17)
+![Animated red and dark header](https://capsule-render.vercel.app/api?type=waving&color=0:05040a,50:740d20,100:ff2e3b&height=190&section=header&text=GITESH%20PATIL&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20AND%20DATA%20SCIENCE%20ENGINEER&descAlignY=60&descSize=17)
 
 [![Typing animation: Applied AI, machine learning and data systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=00E5FF&center=true&vCenter=true&width=600&lines=APPLIED+AI+%2F%2F+MACHINE+LEARNING;BUILDING+INTELLIGENT+SYSTEMS;THINK.+BUILD.+VALIDATE.+EVOLVE.)](https://gitrog09.github.io/)
 
