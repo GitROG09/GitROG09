@@ -1,46 +1,99 @@
-# Hey, I'm Gitesh Patil 👋
+<div align="center">
 
-### AI & Data Science Engineer | Applied AI | Machine Learning
+# GITESH PATIL
 
-I'm a B.E. Artificial Intelligence & Data Science student at Dr. D. Y. Patil Institute of Technology, Pune, interested in building intelligent, reliable and practical software systems.
+**AI & DATA SCIENCE ENGINEER**  
+`APPLIED AI` · `MACHINE LEARNING` · `DATA SYSTEMS`
 
-I enjoy taking ideas from problem definition to implementation, testing and refinement.
+[![Portfolio](https://img.shields.io/badge/EXPLORE-PORTFOLIO-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
+[![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-009bb5?style=for-the-badge)](https://www.linkedin.com/in/gitesh-patil-507431280)
+[![GitHub](https://img.shields.io/badge/FOLLOW-GITHUB-a855f7?style=for-the-badge)](https://github.com/GitROG09)
 
-🌐 **Portfolio:** [gitrog09.github.io](https://gitrog09.github.io/)
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### `01 // SYSTEM PROFILE`
 
-| Project | Description |
-|---|---|
-| **MEDHA** | AI-focused project exploring intelligent software systems. |
-| **Construction Document Redaction** | Automated pipeline for redacting sensitive information in construction documents. |
-| **RecruitIQ** | AI-powered recruitment and resume intelligence system. |
-| **Construction Drawing Classifier** | Automated classification of engineering drawings. |
+```text
+> NAME          Gitesh Patil
+> LOCATION      Pune, India
+> FIELD         Artificial Intelligence & Data Science
+> FOCUS         Applied AI · Machine Learning · Data Systems
+> STATUS        Open to full-time opportunities and internships
+```
 
-## 🛠️ Technologies & Tools
+I'm a B.E. Artificial Intelligence & Data Science student at
+**Dr. D. Y. Patil Institute of Technology, Pune**, interested in building
+intelligent, reliable and practical software systems.
 
-**Languages:** Python, C++, SQL
+I enjoy taking ideas from **problem definition to implementation,
+testing and refinement**.
 
-**Data Science & AI:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Machine Learning, LLM Systems
+---
 
-**Development:** React, JavaScript, HTML, CSS
+### `02 // PROJECT VAULT`
 
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Tableau, Power BI
+#### 🧠 [MEDHA](https://gitrog09.github.io/work/medha/)
 
-## 📌 Currently
+A multi-agent system that coordinates specialist tasks and tracks
+evidence, review decisions and uncertainty.
 
-- Exploring Applied AI and LLM-based systems.
+`PYTHON` `FASTAPI` `REACT` `MULTI-AGENT SYSTEMS`
+
+#### 🛡️ [CONSTRUCTION DOCUMENT REDACTION](https://gitrog09.github.io/work/construction-document-redaction/)
+
+A workspace for processing and reviewing construction PDFs, using
+rule-based processing, Azure OpenAI and optional OCR.
+
+`PYTHON` `AZURE OPENAI` `PYMUPDF` `STREAMLIT`
+
+#### 🎯 [RECRUITIQ](https://gitrog09.github.io/work/recruitiq/)
+
+A candidate-ranking platform combining multiple signals with an
+explainable score breakdown.
+
+`PYTHON` `NLP` `STREAMLIT` `PLOTLY`
+
+#### 📐 [CONSTRUCTION DRAWING CLASSIFIER](https://gitrog09.github.io/work/construction-drawing-classifier/)
+
+A local workspace for classifying drawing PDFs and applying
+pattern-based redactions.
+
+`PYTHON` `FLASK` `SCIKIT-LEARN` `PYMUPDF`
+
+---
+
+### `03 // CAPABILITIES`
+
+**Programming**  
+`Python` `C++` `SQL` `JavaScript`
+
+**AI & data**  
+`Machine Learning` `LLM Systems` `Pandas` `NumPy` `Scikit-learn`
+`Matplotlib` `Seaborn`
+
+**Development**  
+`React` `HTML` `CSS`
+
+**Tools**  
+`Git` `GitHub` `VS Code` `Jupyter` `Google Colab` `Tableau` `Power BI`
+
+---
+
+### `04 // CURRENTLY`
+
+- Exploring **Applied AI and LLM-based systems**.
 - Building and improving practical software projects.
 - Learning, experimenting and participating in technical hackathons.
 
-## 🤝 Connect With Me
-
-- 🌐 [Portfolio](https://gitrog09.github.io/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/gitesh-patil-507431280)
-- 🐙 [GitHub](https://github.com/GitROG09)
-
 ---
 
-*Building. Learning. Experimenting. Improving.*
+<div align="center">
+
+**THINK. BUILD. VALIDATE. EVOLVE.**
+
+[VISIT PORTFOLIO ↗](https://gitrog09.github.io/)  
+`SYSTEM STATUS // OPEN TO OPPORTUNITIES`
+
+</div>
