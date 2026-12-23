@@ -1,99 +1,138 @@
 <div align="center">
 
-# GITESH PATIL
+![Animated red and dark header](https://capsule-render.vercel.app/api?type=waving&color=0:05040a,50:740d20,100:ff2e3b&height=190&section=header&text=GITESH%20PATIL&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20DATA%20SCIENCE%20ENGINEER&descAlignY=60&descSize=17)
 
-**AI & DATA SCIENCE ENGINEER**  
-`APPLIED AI` · `MACHINE LEARNING` · `DATA SYSTEMS`
+[![Typing animation: Applied AI, machine learning and data systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=00E5FF&center=true&vCenter=true&width=600&lines=APPLIED+AI+%2F%2F+MACHINE+LEARNING;BUILDING+INTELLIGENT+SYSTEMS;THINK.+BUILD.+VALIDATE.+EVOLVE.)](https://gitrog09.github.io/)
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE-PORTFOLIO-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
+[![Portfolio](https://img.shields.io/badge/ENTER-PORTFOLIO-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
 [![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-009bb5?style=for-the-badge)](https://www.linkedin.com/in/gitesh-patil-507431280)
-[![GitHub](https://img.shields.io/badge/FOLLOW-GITHUB-a855f7?style=for-the-badge)](https://github.com/GitROG09)
+[![GitHub](https://img.shields.io/badge/EXPLORE-GITHUB-a855f7?style=for-the-badge)](https://github.com/GitROG09)
 
 </div>
 
 ---
 
-### `01 // SYSTEM PROFILE`
+### `01 // SYSTEM PROFILE` &nbsp; 🟢
 
 ```text
-> NAME          Gitesh Patil
-> LOCATION      Pune, India
-> FIELD         Artificial Intelligence & Data Science
-> FOCUS         Applied AI · Machine Learning · Data Systems
-> STATUS        Open to full-time opportunities and internships
+┌─────────────────────────────────────────────────────┐
+│  USER       Gitesh Patil                            │
+│  LOCATION   Pune, India                             │
+│  FIELD      Artificial Intelligence & Data Science  │
+│  FOCUS      Applied AI · ML · Data Systems          │
+│  STATUS     Open to opportunities                   │
+└─────────────────────────────────────────────────────┘
 ```
 
 I'm a B.E. Artificial Intelligence & Data Science student at
-**Dr. D. Y. Patil Institute of Technology, Pune**, interested in building
-intelligent, reliable and practical software systems.
+**Dr. D. Y. Patil Institute of Technology, Pune**.
 
 I enjoy taking ideas from **problem definition to implementation,
-testing and refinement**.
+testing and refinement**—building practical systems and understanding
+where they can fail.
 
 ---
 
 ### `02 // PROJECT VAULT`
 
-#### 🧠 [MEDHA](https://gitrog09.github.io/work/medha/)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A multi-agent system that coordinates specialist tasks and tracks
-evidence, review decisions and uncertainty.
+#### 🧠 MEDHA
 
-`PYTHON` `FASTAPI` `REACT` `MULTI-AGENT SYSTEMS`
+Multi-agent system for coordinating specialists and tracking evidence,
+review decisions and uncertainty.
 
-#### 🛡️ [CONSTRUCTION DOCUMENT REDACTION](https://gitrog09.github.io/work/construction-document-redaction/)
+`PYTHON` `FASTAPI` `REACT`
 
-A workspace for processing and reviewing construction PDFs, using
-rule-based processing, Azure OpenAI and optional OCR.
+[**VIEW CASE STUDY ↗**](https://gitrog09.github.io/work/medha/)
 
-`PYTHON` `AZURE OPENAI` `PYMUPDF` `STREAMLIT`
+</td>
+<td width="50%" valign="top">
 
-#### 🎯 [RECRUITIQ](https://gitrog09.github.io/work/recruitiq/)
+#### 🛡️ DOCUMENT REDACTION
 
-A candidate-ranking platform combining multiple signals with an
-explainable score breakdown.
+A workspace for processing and reviewing construction PDFs with
+rules, Azure OpenAI and optional OCR.
 
-`PYTHON` `NLP` `STREAMLIT` `PLOTLY`
+`PYTHON` `AZURE OPENAI` `PYMUPDF`
 
-#### 📐 [CONSTRUCTION DRAWING CLASSIFIER](https://gitrog09.github.io/work/construction-drawing-classifier/)
+[**VIEW CASE STUDY ↗**](https://gitrog09.github.io/work/construction-document-redaction/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎯 RECRUITIQ
+
+Candidate ranking combining multiple signals with an explainable
+score breakdown.
+
+`PYTHON` `NLP` `STREAMLIT`
+
+[**VIEW CASE STUDY ↗**](https://gitrog09.github.io/work/recruitiq/)
+
+</td>
+<td width="50%" valign="top">
+
+#### 📐 DRAWING CLASSIFIER
 
 A local workspace for classifying drawing PDFs and applying
 pattern-based redactions.
 
-`PYTHON` `FLASK` `SCIKIT-LEARN` `PYMUPDF`
+`PYTHON` `FLASK` `SCIKIT-LEARN`
+
+[**VIEW CASE STUDY ↗**](https://gitrog09.github.io/work/construction-drawing-classifier/)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### `03 // CAPABILITIES`
+### `03 // CAPABILITY MATRIX`
 
-**Programming**  
-`Python` `C++` `SQL` `JavaScript`
+**◈ AI & INTELLIGENT SYSTEMS**
 
-**AI & data**  
-`Machine Learning` `LLM Systems` `Pandas` `NumPy` `Scikit-learn`
-`Matplotlib` `Seaborn`
+![Machine Learning](https://img.shields.io/badge/MACHINE_LEARNING-101625?style=for-the-badge&labelColor=ff2e3b)
+![LLM Systems](https://img.shields.io/badge/LLM_SYSTEMS-101625?style=for-the-badge&labelColor=ff2e3b)
+![NLP](https://img.shields.io/badge/NLP-101625?style=for-the-badge&labelColor=ff2e3b)
+![Multi-Agent Systems](https://img.shields.io/badge/MULTI--AGENT_SYSTEMS-101625?style=for-the-badge&labelColor=ff2e3b)
 
-**Development**  
-`React` `HTML` `CSS`
+**◈ DATA & ANALYTICS**
 
-**Tools**  
-`Git` `GitHub` `VS Code` `Jupyter` `Google Colab` `Tableau` `Power BI`
+![Python](https://img.shields.io/badge/PYTHON-101625?style=for-the-badge&logo=python&logoColor=00e5ff)
+![Pandas](https://img.shields.io/badge/PANDAS-101625?style=for-the-badge&logo=pandas&logoColor=00e5ff)
+![NumPy](https://img.shields.io/badge/NUMPY-101625?style=for-the-badge&logo=numpy&logoColor=00e5ff)
+![Power BI](https://img.shields.io/badge/POWER_BI-101625?style=for-the-badge&logoColor=00e5ff)
+
+**◈ ENGINEERING**
+
+![FastAPI](https://img.shields.io/badge/FASTAPI-101625?style=for-the-badge&logo=fastapi&logoColor=a855f7)
+![React](https://img.shields.io/badge/REACT-101625?style=for-the-badge&logo=react&logoColor=00e5ff)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-101625?style=for-the-badge&logo=typescript&logoColor=00e5ff)
+![Git](https://img.shields.io/badge/GIT-101625?style=for-the-badge&logo=git&logoColor=ff2e3b)
 
 ---
 
-### `04 // CURRENTLY`
+### `04 // FIELD NOTES`
 
-- Exploring **Applied AI and LLM-based systems**.
-- Building and improving practical software projects.
-- Learning, experimenting and participating in technical hackathons.
+🏆 **2nd Place** — vConstruct Hackathon 2026  
+🔬 **Finalist** — Meta PyTorch/OpenEnv Hackathon  
+🤖 **Winner** — National Robotics Competition, IIT Bombay  
 
 ---
 
 <div align="center">
 
-**THINK. BUILD. VALIDATE. EVOLVE.**
+### `DESIGN → IMPLEMENTATION → VALIDATION → IMPROVEMENT`
 
-[VISIT PORTFOLIO ↗](https://gitrog09.github.io/)  
-`SYSTEM STATUS // OPEN TO OPPORTUNITIES`
+**Building systems that work—and understanding where they don't.**
+
+[![Portfolio](https://img.shields.io/badge/OPEN-PORTFOLIO-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
+
+![Dark and red footer](https://capsule-render.vercel.app/api?type=waving&color=0:05040a,50:740d20,100:ff2e3b&height=100&section=footer)
 
 </div>
