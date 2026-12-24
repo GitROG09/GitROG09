@@ -10,8 +10,8 @@
 
 <br />
 
-<img alt="System online — portfolio interface" src="https://img.shields.io/badge/SYSTEM_ONLINE-%2F%2F_PORTFOLIO_INTERFACE-39ff88?style=flat-square&amp;labelColor=0c0e18" />
-<img alt="Location Pune, India" src="https://img.shields.io/badge/LOC-PUNE%2C_INDIA-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="System online — portfolio interface" src="https://img.shields.io/badge/SYSTEM_ONLINE-%2F%2F_PORTFOLIO_INTERFACE-103f26?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Location Pune, India" src="https://img.shields.io/badge/LOC-PUNE%2C_INDIA-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
 
 <br />
 
@@ -21,10 +21,10 @@
 
 <br />
 
-<a href="https://gitrog09.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/EXPLORE-PORTFOLIO_%E2%86%97-ff2e3b?style=for-the-badge&amp;labelColor=0c0e18" /></a>
-<a href="https://gitrog09.github.io/Gitesh_Patil_Resume.pdf"><img alt="Download resume" src="https://img.shields.io/badge/DOWNLOAD-RESUME_%E2%86%93-00e5ff?style=for-the-badge&amp;labelColor=0c0e18" /></a>
-<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-a855f7?style=for-the-badge&amp;labelColor=0c0e18" /></a>
-<a href="mailto:giteshspatil905@gmail.com"><img alt="Send email" src="https://img.shields.io/badge/UPLINK-EMAIL_%E2%86%97-39ff88?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/EXPLORE-PORTFOLIO_%E2%86%97-b91c2e?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/Gitesh_Patil_Resume.pdf"><img alt="Download resume" src="https://img.shields.io/badge/DOWNLOAD-RESUME_%E2%86%93-0e5f76?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-5b21b6?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="mailto:giteshspatil905@gmail.com"><img alt="Send email" src="https://img.shields.io/badge/UPLINK-EMAIL_%E2%86%97-197a42?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 
 </div>
 
@@ -32,8 +32,8 @@
 
 <!-- 02 // SYSTEM PROFILE -->
 <p align="left">
-  <img alt="02 // System Profile" src="https://img.shields.io/badge/02-%2F%2F_SYSTEM_PROFILE-00e5ff?style=flat-square&amp;labelColor=05040a" />
-  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+  <img alt="02 // System Profile" src="https://img.shields.io/badge/02-%2F%2F_SYSTEM_PROFILE-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=14532d" />
 </p>
 
 ## Beyond writing code.
@@ -43,13 +43,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img alt="01 / Think" src="https://img.shields.io/badge/01_%2F_THINK-00e5ff?style=flat-square" />
+  <img alt="01 / Think" src="https://img.shields.io/badge/01_%2F_THINK-0e3a4a?style=flat-square" />
   <br /><br />
   <strong>Understand first</strong><br />
   Define the problem and constraints.
 </td>
 <td width="50%" valign="top">
-  <img alt="02 / Build" src="https://img.shields.io/badge/02_%2F_BUILD-c49bff?style=flat-square" />
+  <img alt="02 / Build" src="https://img.shields.io/badge/02_%2F_BUILD-2e1f54?style=flat-square" />
   <br /><br />
   <strong>Design with purpose</strong><br />
   Choose an approach that solves the actual problem.
@@ -57,13 +57,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img alt="03 / Validate" src="https://img.shields.io/badge/03_%2F_VALIDATE-ff9500?style=flat-square" />
+  <img alt="03 / Validate" src="https://img.shields.io/badge/03_%2F_VALIDATE-4a2808?style=flat-square" />
   <br /><br />
   <strong>Question the output</strong><br />
   Test assumptions, edge cases and failures.
 </td>
 <td width="50%" valign="top">
-  <img alt="04 / Evolve" src="https://img.shields.io/badge/04_%2F_EVOLVE-39ff88?style=flat-square" />
+  <img alt="04 / Evolve" src="https://img.shields.io/badge/04_%2F_EVOLVE-103f26?style=flat-square" />
   <br /><br />
   <strong>Improve continuously</strong><br />
   Learn from results and refine the solution.
@@ -88,8 +88,8 @@ status: Open to full-time opportunities and internships
 
 <!-- 03 // CAPABILITY MATRIX -->
 <p align="left">
-  <img alt="03 // Capability Matrix" src="https://img.shields.io/badge/03-%2F%2F_CAPABILITY_MATRIX-a855f7?style=flat-square&amp;labelColor=05040a" />
-  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+  <img alt="03 // Capability Matrix" src="https://img.shields.io/badge/03-%2F%2F_CAPABILITY_MATRIX-2e1f54?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=14532d" />
 </p>
 
 ## Capability matrix.
@@ -97,19 +97,19 @@ status: Open to full-time opportunities and internships
 <table>
 <tr>
 <td width="33%" valign="top">
-  <img alt="Capability 01 — Programming" src="https://img.shields.io/badge/CAPABILITY_%2F_01-00e5ff?style=flat-square" />
+  <img alt="Capability 01 — Programming" src="https://img.shields.io/badge/CAPABILITY_%2F_01-0e3a4a?style=flat-square" />
   <br />
   <strong>Programming</strong><br /><br />
   <code>Python</code> <code>C++</code> <code>JavaScript</code> <code>SQL (Basics)</code>
 </td>
 <td width="33%" valign="top">
-  <img alt="Capability 02 — AI and Intelligent Systems" src="https://img.shields.io/badge/CAPABILITY_%2F_02-c49bff?style=flat-square" />
+  <img alt="Capability 02 — AI and Intelligent Systems" src="https://img.shields.io/badge/CAPABILITY_%2F_02-2e1f54?style=flat-square" />
   <br />
   <strong>AI &amp; Intelligent Systems</strong><br /><br />
   <code>Machine Learning</code> <code>LLM APIs</code> <code>Generative AI</code> <code>NLP</code> <code>NER</code> <code>Sentence Transformers</code> <code>Multi-Agent Systems</code> <code>MCP</code>
 </td>
 <td width="33%" valign="top">
-  <img alt="Capability 03 — Data and Analytics" src="https://img.shields.io/badge/CAPABILITY_%2F_03-ff9500?style=flat-square" />
+  <img alt="Capability 03 — Data and Analytics" src="https://img.shields.io/badge/CAPABILITY_%2F_03-4a2808?style=flat-square" />
   <br />
   <strong>Data &amp; Analytics</strong><br /><br />
   <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code> <code>Plotly</code> <code>Power BI</code> <code>EDA</code>
@@ -117,13 +117,13 @@ status: Open to full-time opportunities and internships
 </tr>
 <tr>
 <td colspan="2" valign="top">
-  <img alt="Capability 04 — Frameworks and Tools" src="https://img.shields.io/badge/CAPABILITY_%2F_04-39ff88?style=flat-square" />
+  <img alt="Capability 04 — Frameworks and Tools" src="https://img.shields.io/badge/CAPABILITY_%2F_04-103f26?style=flat-square" />
   <br />
   <strong>Frameworks &amp; Tools</strong><br /><br />
   <code>Scikit-learn</code> <code>Streamlit</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Azure</code> <code>Pytest</code>
 </td>
 <td valign="top">
-  <img alt="Capability 05 — Core Foundations" src="https://img.shields.io/badge/CAPABILITY_%2F_05-ff8c9a?style=flat-square" />
+  <img alt="Capability 05 — Core Foundations" src="https://img.shields.io/badge/CAPABILITY_%2F_05-4a1c28?style=flat-square" />
   <br />
   <strong>Core Foundations</strong><br /><br />
   <code>DSA</code> <code>OOP</code> <code>Linear Algebra</code> <code>Probability</code> <code>Statistics</code>
@@ -139,9 +139,9 @@ status: Open to full-time opportunities and internships
 
 <!-- 04 // PROJECT VAULT -->
 <p align="left">
-  <img alt="04 // Project Vault" src="https://img.shields.io/badge/04-%2F%2F_PROJECT_VAULT-00e5ff?style=flat-square&amp;labelColor=05040a" />
-  <img alt="04 Modules" src="https://img.shields.io/badge/04-MODULES-0c0e18?style=flat-square&amp;labelColor=ff9500" />
-  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+  <img alt="04 // Project Vault" src="https://img.shields.io/badge/04-%2F%2F_PROJECT_VAULT-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="04 Modules" src="https://img.shields.io/badge/04-MODULES-4a2808?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=14532d" />
 </p>
 
 ## Project vault.
@@ -150,7 +150,7 @@ status: Open to full-time opportunities and internships
 <tr>
 <td width="50%" valign="top">
 
-<img alt="Project 01 — Build" src="https://img.shields.io/badge/PROJECT_%2F_01-%E2%97%8F_BUILD-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Project 01 — Build" src="https://img.shields.io/badge/PROJECT_%2F_01-%E2%97%8F_BUILD-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
 
 <h3><a href="https://gitrog09.github.io/work/medha/">MEDHA</a></h3>
 <sub><strong>MULTI-AGENT INTELLIGENCE SYSTEM</strong></sub>
@@ -159,20 +159,20 @@ A multi-agent framework for coordinating specialists and reviewing evidence with
 
 <sub><code>SYSTEM / FLOW</code><br />Task &amp; sources → Planner &amp; scheduler → Specialists &amp; evidence → Review &amp; synthesis</sub>
 
-<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
-<img alt="FastAPI" src="https://img.shields.io/badge/%E2%96%AA-FASTAPI-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
-<img alt="React" src="https://img.shields.io/badge/%E2%96%AA-REACT-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
-<img alt="MCP" src="https://img.shields.io/badge/%E2%96%AA-MCP-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=0e5f76" />
+<img alt="FastAPI" src="https://img.shields.io/badge/%E2%96%AA-FASTAPI-0c0e18?style=flat-square&amp;labelColor=0e5f76" />
+<img alt="React" src="https://img.shields.io/badge/%E2%96%AA-REACT-0c0e18?style=flat-square&amp;labelColor=0e5f76" />
+<img alt="MCP" src="https://img.shields.io/badge/%E2%96%AA-MCP-0c0e18?style=flat-square&amp;labelColor=0e5f76" />
 
 <br />
 
-<a href="https://gitrog09.github.io/work/medha/"><img alt="MEDHA case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-00e5ff?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/work/medha/"><img alt="MEDHA case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-0e5f76?style=flat-square&amp;labelColor=0c0e18" /></a>
 <a href="https://github.com/GitROG09/MEDHA"><img alt="MEDHA GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<img alt="Project 02 — Build" src="https://img.shields.io/badge/PROJECT_%2F_02-%E2%97%8F_BUILD-c49bff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Project 02 — Build" src="https://img.shields.io/badge/PROJECT_%2F_02-%E2%97%8F_BUILD-2e1f54?style=flat-square&amp;labelColor=0c0e18" />
 
 <h3><a href="https://gitrog09.github.io/work/construction-document-redaction/">Construction Document Redaction</a></h3>
 <sub><strong>VCONSTRUCT INTERNSHIP PROJECT</strong></sub>
@@ -181,14 +181,14 @@ A local workspace for redacting construction PDFs while aiming to retain technic
 
 <sub><code>SYSTEM / FLOW</code><br />Documents &amp; drawings → Redaction &amp; pseudonymization → Verification &amp; review → Outputs &amp; quarantine</sub>
 
-<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=c49bff" />
-<img alt="Azure OpenAI" src="https://img.shields.io/badge/%E2%96%AA-AZURE_OPENAI-0c0e18?style=flat-square&amp;labelColor=c49bff" />
-<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=c49bff" />
-<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=c49bff" />
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=4c2a85" />
+<img alt="Azure OpenAI" src="https://img.shields.io/badge/%E2%96%AA-AZURE_OPENAI-0c0e18?style=flat-square&amp;labelColor=4c2a85" />
+<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=4c2a85" />
+<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=4c2a85" />
 
 <br />
 
-<a href="https://gitrog09.github.io/work/construction-document-redaction/"><img alt="Construction Document Redaction case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-c49bff?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/work/construction-document-redaction/"><img alt="Construction Document Redaction case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-4c2a85?style=flat-square&amp;labelColor=0c0e18" /></a>
 <a href="https://github.com/GitROG09/Construction-Document-Redaction"><img alt="Construction Document Redaction GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
@@ -196,7 +196,7 @@ A local workspace for redacting construction PDFs while aiming to retain technic
 <tr>
 <td width="50%" valign="top">
 
-<img alt="Project 03 — Build" src="https://img.shields.io/badge/PROJECT_%2F_03-%E2%97%8F_BUILD-ff9500?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Project 03 — Build" src="https://img.shields.io/badge/PROJECT_%2F_03-%E2%97%8F_BUILD-4a2808?style=flat-square&amp;labelColor=0c0e18" />
 
 <h3><a href="https://gitrog09.github.io/work/recruitiq/">RecruitIQ</a></h3>
 <sub><strong>AI HIRING INTELLIGENCE PLATFORM</strong></sub>
@@ -205,20 +205,20 @@ An explainable hybrid ranking engine scoring candidates across six dimensions wi
 
 <sub><code>SYSTEM / FLOW</code><br />Uploads → Six scoring dimensions → Weighted ranking → Dashboard &amp; export</sub>
 
-<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=ff9500" />
-<img alt="NLP" src="https://img.shields.io/badge/%E2%96%AA-SENTENCE_TRANSFORMERS-0c0e18?style=flat-square&amp;labelColor=ff9500" />
-<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=ff9500" />
-<img alt="Plotly" src="https://img.shields.io/badge/%E2%96%AA-PLOTLY-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=8a4b08" />
+<img alt="NLP" src="https://img.shields.io/badge/%E2%96%AA-SENTENCE_TRANSFORMERS-0c0e18?style=flat-square&amp;labelColor=8a4b08" />
+<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=8a4b08" />
+<img alt="Plotly" src="https://img.shields.io/badge/%E2%96%AA-PLOTLY-0c0e18?style=flat-square&amp;labelColor=8a4b08" />
 
 <br />
 
-<a href="https://gitrog09.github.io/work/recruitiq/"><img alt="RecruitIQ case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-ff9500?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/work/recruitiq/"><img alt="RecruitIQ case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-8a4b08?style=flat-square&amp;labelColor=0c0e18" /></a>
 <a href="https://github.com/GitROG09/RecruitIQ"><img alt="RecruitIQ GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<img alt="Project 04 — Build" src="https://img.shields.io/badge/PROJECT_%2F_04-%E2%97%8F_BUILD-39ff88?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Project 04 — Build" src="https://img.shields.io/badge/PROJECT_%2F_04-%E2%97%8F_BUILD-103f26?style=flat-square&amp;labelColor=0c0e18" />
 
 <h3><a href="https://gitrog09.github.io/work/construction-drawing-classifier/">Construction Drawing Classifier</a></h3>
 <sub><strong>VCONSTRUCT HACKATHON 2026 · 2ND PLACE</strong></sub>
@@ -227,14 +227,14 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 
 <sub><code>SYSTEM / FLOW</code><br />Drawing PDFs → Classification → Six disciplines &amp; confidence → Redaction</sub>
 
-<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=39ff88" />
-<img alt="Flask" src="https://img.shields.io/badge/%E2%96%AA-FLASK-0c0e18?style=flat-square&amp;labelColor=39ff88" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/%E2%96%AA-SCIKIT--LEARN-0c0e18?style=flat-square&amp;labelColor=39ff88" />
-<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=166534" />
+<img alt="Flask" src="https://img.shields.io/badge/%E2%96%AA-FLASK-0c0e18?style=flat-square&amp;labelColor=166534" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/%E2%96%AA-SCIKIT--LEARN-0c0e18?style=flat-square&amp;labelColor=166534" />
+<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=166534" />
 
 <br />
 
-<a href="https://gitrog09.github.io/work/construction-drawing-classifier/"><img alt="Construction Drawing Classifier case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-39ff88?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/work/construction-drawing-classifier/"><img alt="Construction Drawing Classifier case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-166534?style=flat-square&amp;labelColor=0c0e18" /></a>
 <a href="https://github.com/GitROG09/Construction-Drawing-Classifier"><img alt="Construction Drawing Classifier GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
@@ -242,15 +242,15 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 </table>
 
 <div align="center">
-  <a href="https://gitrog09.github.io/#work"><img alt="Open full project vault" src="https://img.shields.io/badge/ACCESS-FULL_PROJECT_VAULT_%E2%86%97-ff2e3b?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+  <a href="https://gitrog09.github.io/#work"><img alt="Open full project vault" src="https://img.shields.io/badge/ACCESS-FULL_PROJECT_VAULT_%E2%86%97-b91c2e?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 </div>
 
 ---
 
 <!-- 05 // EXPERIENCE LOGS -->
 <p align="left">
-  <img alt="05 // Experience Logs" src="https://img.shields.io/badge/05-%2F%2F_EXPERIENCE_LOGS-39ff88?style=flat-square&amp;labelColor=05040a" />
-  <img alt="03 Entries" src="https://img.shields.io/badge/03-ENTRIES-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+  <img alt="05 // Experience Logs" src="https://img.shields.io/badge/05-%2F%2F_EXPERIENCE_LOGS-103f26?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="03 Entries" src="https://img.shields.io/badge/03-ENTRIES-0c0e18?style=flat-square&amp;labelColor=14532d" />
 </p>
 
 ## Experience logs.
@@ -258,7 +258,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 <table>
 <tr>
   <td width="18%" valign="top">
-    <img alt="Record 01" src="https://img.shields.io/badge/RECORD_%2F_01-39ff88?style=flat-square" /><br />
+    <img alt="Record 01" src="https://img.shields.io/badge/RECORD_%2F_01-103f26?style=flat-square" /><br />
     <sub><code>Jul 2026 – Dec 2026</code></sub>
   </td>
   <td width="82%" valign="top">
@@ -268,7 +268,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 </tr>
 <tr>
   <td width="18%" valign="top">
-    <img alt="Record 02" src="https://img.shields.io/badge/RECORD_%2F_02-00e5ff?style=flat-square" /><br />
+    <img alt="Record 02" src="https://img.shields.io/badge/RECORD_%2F_02-0e3a4a?style=flat-square" /><br />
     <sub><code>Jan 2026 – Mar 2026</code></sub>
   </td>
   <td width="82%" valign="top">
@@ -278,7 +278,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 </tr>
 <tr>
   <td width="18%" valign="top">
-    <img alt="Record 03" src="https://img.shields.io/badge/RECORD_%2F_03-c49bff?style=flat-square" /><br />
+    <img alt="Record 03" src="https://img.shields.io/badge/RECORD_%2F_03-2e1f54?style=flat-square" /><br />
     <sub><code>Dec 2025 – Jan 2026</code></sub>
   </td>
   <td width="82%" valign="top">
@@ -292,16 +292,16 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 
 <!-- 05.A // ACHIEVEMENTS -->
 <p align="left">
-  <img alt="05.A // Achievements" src="https://img.shields.io/badge/05.A-%2F%2F_ACHIEVEMENTS-00e5ff?style=flat-square&amp;labelColor=05040a" />
-  <img alt="05.B // Leadership" src="https://img.shields.io/badge/05.B-%2F%2F_LEADERSHIP-c49bff?style=flat-square&amp;labelColor=05040a" />
-  <img alt="05.C // Education" src="https://img.shields.io/badge/05.C-%2F%2F_EDUCATION-39ff88?style=flat-square&amp;labelColor=05040a" />
+  <img alt="05.A // Achievements" src="https://img.shields.io/badge/05.A-%2F%2F_ACHIEVEMENTS-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="05.B // Leadership" src="https://img.shields.io/badge/05.B-%2F%2F_LEADERSHIP-2e1f54?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="05.C // Education" src="https://img.shields.io/badge/05.C-%2F%2F_EDUCATION-103f26?style=flat-square&amp;labelColor=0c0e18" />
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img alt="Recognition Archive" src="https://img.shields.io/badge/RECOGNITION_ARCHIVE-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Recognition Archive" src="https://img.shields.io/badge/RECOGNITION_ARCHIVE-0e3a4a?style=flat-square" />
 
 - `01` **2nd Place** — vConstruct Hackathon 2026 *(individual)*
 - `02` **Finalist** — Meta PyTorch/OpenEnv Hackathon *(Scaler School of Technology)*
@@ -310,7 +310,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 </td>
 <td width="50%" valign="top">
 
-<img alt="Collaboration Network" src="https://img.shields.io/badge/COLLABORATION_NETWORK-c49bff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Collaboration Network" src="https://img.shields.io/badge/COLLABORATION_NETWORK-2e1f54?style=flat-square" />
 
 - `01` **Secretary, S4DS** — Planned VORTEXA and technical events; coordinated teams and faculty
 - `02` **PR Head, ByteMinds Society** — External communication and event promotion
@@ -321,7 +321,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 <tr>
 <td colspan="2" valign="top">
 
-<img alt="Academic Record" src="https://img.shields.io/badge/ACADEMIC_RECORD-2023_%E2%80%93_2027-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Academic Record" src="https://img.shields.io/badge/ACADEMIC_RECORD-2023_%E2%80%93_2027-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
 
 **B.E. in Artificial Intelligence and Data Science** — Dr. D. Y. Patil Institute of Technology, Pimpri, Pune &nbsp;·&nbsp; `CGPA: 8.59/10`
 
@@ -334,16 +334,16 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 <!-- 06 // OPEN UPLINK -->
 <div align="center">
 
-<img alt="06 // Open Uplink" src="https://img.shields.io/badge/06-%2F%2F_OPEN_UPLINK-39ff88?style=flat-square&amp;labelColor=05040a" />
-<img alt="Channel available" src="https://img.shields.io/badge/%E2%97%8F-AVAILABLE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+<img alt="06 // Open Uplink" src="https://img.shields.io/badge/06-%2F%2F_OPEN_UPLINK-103f26?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Channel available" src="https://img.shields.io/badge/%E2%97%8F-AVAILABLE-0c0e18?style=flat-square&amp;labelColor=14532d" />
 
 ## Let's connect.
 
 **Open to full-time opportunities and internships.**
 
 <a href="https://gitrog09.github.io/"><img alt="Enter portfolio" src="https://img.shields.io/badge/ENTER-PORTFOLIO_%E2%86%97-197a42?style=for-the-badge&amp;labelColor=0c0e18" /></a>
-<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-00e5ff?style=for-the-badge&amp;labelColor=0c0e18" /></a>
-<a href="mailto:giteshspatil905@gmail.com"><img alt="Email Gitesh" src="https://img.shields.io/badge/SEND-giteshspatil905%40gmail.com-a855f7?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-0e5f76?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="mailto:giteshspatil905@gmail.com"><img alt="Email Gitesh" src="https://img.shields.io/badge/SEND-giteshspatil905%40gmail.com-5b21b6?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 
 <br />
 
