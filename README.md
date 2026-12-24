@@ -1,216 +1,354 @@
 <div align="center">
 
-<img width="100%" alt="Gitesh Patil — AI and Data Science Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:05040a,25:350813,55:8b102c,80:00a6c7,100:740d20&amp;text=GITESH%20PATIL&amp;fontSize=62&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=AI%20AND%20DATA%20SCIENCE%20ENGINEER&amp;descSize=17&amp;descAlignY=59&amp;animation=fadeIn" />
+<img width="100%" alt="Gitesh Suryakant Patil — AI & Data Science Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:05040a,28:350813,52:8b102c,76:06283d,100:05040a&amp;text=GITESH%20PATIL&amp;fontSize=62&amp;fontColor=f8fafc&amp;fontAlignY=37&amp;desc=GitROG%20%2F%20OS%20%E2%80%94%20AI%20%26%20DATA%20SCIENCE%20ENGINEER&amp;descSize=16&amp;descAlignY=58&amp;animation=fadeIn" />
+
+<br />
 
 <a href="https://gitrog09.github.io/">
-<img alt="Applied AI, machine learning and engineering intelligent systems" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;pause=850&amp;color=00E5FF&amp;center=true&amp;width=750&amp;lines=APPLIED+AI+%2F%2F+MACHINE+LEARNING;ENGINEERING+INTELLIGENT+SYSTEMS;THINK.+BUILD.+VALIDATE.+EVOLVE" />
+  <img src="https://gitrog09.github.io/gitrog-logo.png" width="76" height="76" alt="GitROG / OS logo" />
 </a>
 
 <br />
 
-<a href="https://gitrog09.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/EXPLORE-PORTFOLIO-ff2e3b?style=for-the-badge" /></a>
-<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN-009bb5?style=for-the-badge" /></a>
-<a href="mailto:giteshspatil905@gmail.com"><img alt="Send an email" src="https://img.shields.io/badge/SEND-MESSAGE-a855f7?style=for-the-badge" /></a>
+<img alt="System online — portfolio interface" src="https://img.shields.io/badge/SYSTEM_ONLINE-%2F%2F_PORTFOLIO_INTERFACE-39ff88?style=flat-square&amp;labelColor=0c0e18" />
+<img alt="Location Pune, India" src="https://img.shields.io/badge/LOC-PUNE%2C_INDIA-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+
+<br /><br />
+
+<a href="https://gitrog09.github.io/">
+  <img alt="IDENTITY.EXE — AI and Data Science Engineer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=2800&amp;pause=900&amp;color=00E5FF&amp;background=0C0E18&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=44&amp;lines=%3E+IDENTITY.EXE+%7C+AI+%26+Data+Science+Engineer;%3E+Machine+Learning+%C2%B7+LLM+Systems+%C2%B7+Applied+AI;%3E+Think+%E2%86%92+Build+%E2%86%92+Validate+%E2%86%92+Evolve" />
+</a>
+
+<br /><br />
+
+<a href="https://gitrog09.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/EXPLORE-PORTFOLIO_%E2%86%97-ff2e3b?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://gitrog09.github.io/Gitesh_Patil_Resume.pdf"><img alt="Download resume" src="https://img.shields.io/badge/DOWNLOAD-RESUME_%E2%86%93-00e5ff?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-a855f7?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="mailto:giteshspatil905@gmail.com"><img alt="Send email" src="https://img.shields.io/badge/UPLINK-EMAIL_%E2%86%97-39ff88?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 
 </div>
 
 ---
 
-<div align="center">
+<!-- 02 // SYSTEM PROFILE -->
+<p align="left">
+  <img alt="02 // System Profile" src="https://img.shields.io/badge/02-%2F%2F_SYSTEM_PROFILE-00e5ff?style=flat-square&amp;labelColor=05040a" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+</p>
 
-## `SYSTEM BOOT // 01`
+## Beyond writing code.
 
-### Building intelligent systems. Engineering practical solutions.
+> I believe good engineering is not just about making something work. It is about understanding why it works, knowing where it can fail and making it better.
 
-*Artificial Intelligence · Data Science · Software Engineering*
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+  <img alt="01 / Think" src="https://img.shields.io/badge/01_%2F_THINK-00e5ff?style=flat-square" />
+  <br /><br />
+  <strong>Understand first</strong><br />
+  Define the problem and constraints.
+</td>
+<td width="50%" valign="top">
+  <img alt="02 / Build" src="https://img.shields.io/badge/02_%2F_BUILD-c49bff?style=flat-square" />
+  <br /><br />
+  <strong>Design with purpose</strong><br />
+  Choose an approach that solves the actual problem.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img alt="03 / Validate" src="https://img.shields.io/badge/03_%2F_VALIDATE-ff9500?style=flat-square" />
+  <br /><br />
+  <strong>Question the output</strong><br />
+  Test assumptions, edge cases and failures.
+</td>
+<td width="50%" valign="top">
+  <img alt="04 / Evolve" src="https://img.shields.io/badge/04_%2F_EVOLVE-39ff88?style=flat-square" />
+  <br /><br />
+  <strong>Improve continuously</strong><br />
+  Learn from results and refine the solution.
+</td>
+</tr>
+</table>
 
 ```yaml
-name: Gitesh Patil
-location: Pune, India
-education: B.E. Artificial Intelligence and Data Science
-expected_graduation: 2027
-
+name: Gitesh Suryakant Patil
+interface: GitROG / OS
+location: Pune, Maharashtra, India
+education: B.E. Artificial Intelligence and Data Science (2023–2027)
 focus:
-  - Applied AI and machine learning
-  - LLM applications and multi-agent systems
-  - Data analytics
-
-approach: Think → Build → Validate → Evolve
+  - Applied AI and Machine Learning
+  - LLM Applications and Multi-Agent Systems
+  - Data Science and Analytics
+cycle: Design → Implementation → Validation → Improvement
 status: Open to full-time opportunities and internships
 ```
 
-I enjoy taking ideas from problem definition through implementation,
-testing and refinement. I care about building practical systems,
-understanding where they can fail, and improving them with evidence.
+---
+
+<!-- 03 // CAPABILITY MATRIX -->
+<p align="left">
+  <img alt="03 // Capability Matrix" src="https://img.shields.io/badge/03-%2F%2F_CAPABILITY_MATRIX-a855f7?style=flat-square&amp;labelColor=05040a" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+</p>
+
+## Capability matrix.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+  <img alt="Capability 01 — Programming" src="https://img.shields.io/badge/CAPABILITY_%2F_01-00e5ff?style=flat-square" />
+  <br />
+  <strong>Programming</strong><br /><br />
+  <code>Python</code> <code>C++</code> <code>JavaScript</code> <code>SQL (Basics)</code>
+</td>
+<td width="33%" valign="top">
+  <img alt="Capability 02 — AI and Intelligent Systems" src="https://img.shields.io/badge/CAPABILITY_%2F_02-c49bff?style=flat-square" />
+  <br />
+  <strong>AI &amp; Intelligent Systems</strong><br /><br />
+  <code>Machine Learning</code> <code>LLM APIs</code> <code>Generative AI</code> <code>NLP</code> <code>NER</code> <code>Sentence Transformers</code> <code>Multi-Agent Systems</code> <code>MCP</code>
+</td>
+<td width="33%" valign="top">
+  <img alt="Capability 03 — Data and Analytics" src="https://img.shields.io/badge/CAPABILITY_%2F_03-ff9500?style=flat-square" />
+  <br />
+  <strong>Data &amp; Analytics</strong><br /><br />
+  <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code> <code>Plotly</code> <code>Power BI</code> <code>EDA</code>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+  <img alt="Capability 04 — Frameworks and Tools" src="https://img.shields.io/badge/CAPABILITY_%2F_04-39ff88?style=flat-square" />
+  <br />
+  <strong>Frameworks &amp; Tools</strong><br /><br />
+  <code>Scikit-learn</code> <code>Streamlit</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Azure</code> <code>Pytest</code>
+</td>
+<td valign="top">
+  <img alt="Capability 05 — Core Foundations" src="https://img.shields.io/badge/CAPABILITY_%2F_05-ff8c9a?style=flat-square" />
+  <br />
+  <strong>Core Foundations</strong><br /><br />
+  <code>DSA</code> <code>OOP</code> <code>Linear Algebra</code> <code>Probability</code> <code>Statistics</code>
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <img alt="Languages, frameworks and developer tools" src="https://skillicons.dev/icons?i=python,cpp,js,ts,fastapi,flask,react,vite,git,github,docker,azure,vscode&amp;theme=dark" />
+</div>
 
 ---
 
-<div align="center">
+<!-- 04 // PROJECT VAULT -->
+<p align="left">
+  <img alt="04 // Project Vault" src="https://img.shields.io/badge/04-%2F%2F_PROJECT_VAULT-00e5ff?style=flat-square&amp;labelColor=05040a" />
+  <img alt="04 Modules" src="https://img.shields.io/badge/04-MODULES-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+  <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+</p>
 
-## `SYSTEM LOG // 02`
-
-### EXPERIENCE
-
-</div>
-
-**`01` · vConstruct — Project Intern (ML Developer)**  
-*Jul 2026 – Dec 2026*
-
-Built Python workflows for construction-document redaction using
-Azure OpenAI, PyMuPDF and optional OCR, with verification and
-human-review support.
-
-**`02` · Blood Warriors Foundation — Data Analyst**  
-*Jan 2026 – Mar 2026*
-
-Cleaned and analyzed donor records and delivered a dashboard and
-campaign reports.
-
-**`03` · AICTE–Microsoft Elevate — Power BI Intern**  
-*Dec 2025 – Jan 2026*
-
-Completed training in Power BI, dashboards and data visualization.
-
----
-
-<div align="center">
-
-## `PROJECT ARCHIVE // 03`
-
-### FOUR PROJECTS · ONE ENGINEERING MINDSET
-
-</div>
+## Project vault.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 MEDHA
+<img alt="Project 01 — Build" src="https://img.shields.io/badge/PROJECT_%2F_01-%E2%97%8F_BUILD-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
 
-**Multi-agent intelligence**
+<h3><a href="https://gitrog09.github.io/work/medha/">MEDHA</a></h3>
+<sub><strong>MULTI-AGENT INTELLIGENCE SYSTEM</strong></sub>
 
-Coordinates specialist tasks while tracking evidence, review decisions
-and uncertainty.
+A multi-agent framework for coordinating specialists and reviewing evidence with explicit uncertainty.
 
-`PYTHON` `FASTAPI` `REACT`
+<sub><code>SYSTEM / FLOW</code><br />Task &amp; sources → Planner &amp; scheduler → Specialists &amp; evidence → Review &amp; synthesis</sub>
 
-[CASE STUDY ↗](https://gitrog09.github.io/work/medha/)  
-[SOURCE CODE ↗](https://github.com/GitROG09/MEDHA)
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
+<img alt="FastAPI" src="https://img.shields.io/badge/%E2%96%AA-FASTAPI-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
+<img alt="React" src="https://img.shields.io/badge/%E2%96%AA-REACT-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
+<img alt="MCP" src="https://img.shields.io/badge/%E2%96%AA-MCP-0c0e18?style=flat-square&amp;labelColor=00e5ff" />
+
+<br />
+
+<a href="https://gitrog09.github.io/work/medha/"><img alt="MEDHA case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-00e5ff?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://github.com/GitROG09/MEDHA"><img alt="MEDHA GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ DOCUMENT REDACTION
+<img alt="Project 02 — Build" src="https://img.shields.io/badge/PROJECT_%2F_02-%E2%97%8F_BUILD-c49bff?style=flat-square&amp;labelColor=0c0e18" />
 
-**Intelligent document processing**
+<h3><a href="https://gitrog09.github.io/work/construction-document-redaction/">Construction Document Redaction</a></h3>
+<sub><strong>VCONSTRUCT INTERNSHIP PROJECT</strong></sub>
 
-A workspace for processing construction PDFs and supporting
-redaction and human review.
+A local workspace for redacting construction PDFs while aiming to retain technical content, with verification and human-review support.
 
-`PYTHON` `AZURE OPENAI` `PYMUPDF`
+<sub><code>SYSTEM / FLOW</code><br />Documents &amp; drawings → Redaction &amp; pseudonymization → Verification &amp; review → Outputs &amp; quarantine</sub>
 
-[CASE STUDY ↗](https://gitrog09.github.io/work/construction-document-redaction/)  
-[SOURCE CODE ↗](https://github.com/GitROG09/Construction-Document-Redaction)
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=c49bff" />
+<img alt="Azure OpenAI" src="https://img.shields.io/badge/%E2%96%AA-AZURE_OPENAI-0c0e18?style=flat-square&amp;labelColor=c49bff" />
+<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=c49bff" />
+<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=c49bff" />
+
+<br />
+
+<a href="https://gitrog09.github.io/work/construction-document-redaction/"><img alt="Construction Document Redaction case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-c49bff?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://github.com/GitROG09/Construction-Document-Redaction"><img alt="Construction Document Redaction GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 RECRUITIQ
+<img alt="Project 03 — Build" src="https://img.shields.io/badge/PROJECT_%2F_03-%E2%97%8F_BUILD-ff9500?style=flat-square&amp;labelColor=0c0e18" />
 
-**Explainable candidate ranking**
+<h3><a href="https://gitrog09.github.io/work/recruitiq/">RecruitIQ</a></h3>
+<sub><strong>AI HIRING INTELLIGENCE PLATFORM</strong></sub>
 
-Combines multiple candidate signals into rankings with an
-interpretable score breakdown.
+An explainable hybrid ranking engine scoring candidates across six dimensions with adjustable weights and score breakdowns.
 
-`PYTHON` `NLP` `STREAMLIT`
+<sub><code>SYSTEM / FLOW</code><br />Uploads → Six scoring dimensions → Weighted ranking → Dashboard &amp; export</sub>
 
-[CASE STUDY ↗](https://gitrog09.github.io/work/recruitiq/)  
-[SOURCE CODE ↗](https://github.com/GitROG09/RecruitIQ)
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+<img alt="NLP" src="https://img.shields.io/badge/%E2%96%AA-SENTENCE_TRANSFORMERS-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+<img alt="Streamlit" src="https://img.shields.io/badge/%E2%96%AA-STREAMLIT-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+<img alt="Plotly" src="https://img.shields.io/badge/%E2%96%AA-PLOTLY-0c0e18?style=flat-square&amp;labelColor=ff9500" />
+
+<br />
+
+<a href="https://gitrog09.github.io/work/recruitiq/"><img alt="RecruitIQ case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-ff9500?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://github.com/GitROG09/RecruitIQ"><img alt="RecruitIQ GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📐 DRAWING CLASSIFIER
+<img alt="Project 04 — Build" src="https://img.shields.io/badge/PROJECT_%2F_04-%E2%97%8F_BUILD-39ff88?style=flat-square&amp;labelColor=0c0e18" />
 
-**PDF classification and redaction**
+<h3><a href="https://gitrog09.github.io/work/construction-drawing-classifier/">Construction Drawing Classifier</a></h3>
+<sub><strong>VCONSTRUCT HACKATHON 2026 · 2ND PLACE</strong></sub>
 
-Classifies construction drawing PDFs and applies pattern-based
-redaction workflows.
+Classifies construction drawing PDFs into six disciplines using rules and a trained model, and applies pattern-based redactions.
 
-`PYTHON` `FLASK` `SCIKIT-LEARN`
+<sub><code>SYSTEM / FLOW</code><br />Drawing PDFs → Classification → Six disciplines &amp; confidence → Redaction</sub>
 
-[CASE STUDY ↗](https://gitrog09.github.io/work/construction-drawing-classifier/)  
-[SOURCE CODE ↗](https://github.com/GitROG09/Construction-Drawing-Classifier)
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+<img alt="Flask" src="https://img.shields.io/badge/%E2%96%AA-FLASK-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/%E2%96%AA-SCIKIT--LEARN-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+<img alt="PyMuPDF" src="https://img.shields.io/badge/%E2%96%AA-PYMUPDF-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+
+<br />
+
+<a href="https://gitrog09.github.io/work/construction-drawing-classifier/"><img alt="Construction Drawing Classifier case study" src="https://img.shields.io/badge/CASE_STUDY-%E2%86%97-39ff88?style=flat-square&amp;labelColor=0c0e18" /></a>
+<a href="https://github.com/GitROG09/Construction-Drawing-Classifier"><img alt="Construction Drawing Classifier GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&amp;labelColor=0c0e18" /></a>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/ACCESS-FULL_PROJECT_ARCHIVE-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
-
+  <a href="https://gitrog09.github.io/#work"><img alt="Open full project vault" src="https://img.shields.io/badge/ACCESS-FULL_PROJECT_VAULT_%E2%86%97-ff2e3b?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 </div>
 
 ---
 
+<!-- 05 // EXPERIENCE LOGS -->
+<p align="left">
+  <img alt="05 // Experience Logs" src="https://img.shields.io/badge/05-%2F%2F_EXPERIENCE_LOGS-39ff88?style=flat-square&amp;labelColor=05040a" />
+  <img alt="03 Entries" src="https://img.shields.io/badge/03-ENTRIES-0c0e18?style=flat-square&amp;labelColor=39ff88" />
+</p>
+
+## Experience logs.
+
+<table>
+<tr>
+  <td width="18%" valign="top">
+    <img alt="Record 01" src="https://img.shields.io/badge/RECORD_%2F_01-39ff88?style=flat-square" /><br />
+    <sub><code>Jul 2026 – Dec 2026</code></sub>
+  </td>
+  <td width="82%" valign="top">
+    <strong>Project Intern (ML Developer)</strong> · <code>vConstruct Private Limited</code><br />
+    Wrote Python workflows for construction-document redaction using Azure OpenAI, PyMuPDF and optional OCR, with verification, pseudonymization, batch processing and quarantine review support.
+  </td>
+</tr>
+<tr>
+  <td width="18%" valign="top">
+    <img alt="Record 02" src="https://img.shields.io/badge/RECORD_%2F_02-00e5ff?style=flat-square" /><br />
+    <sub><code>Jan 2026 – Mar 2026</code></sub>
+  </td>
+  <td width="82%" valign="top">
+    <strong>Data Analyst</strong> · <code>Blood Warriors Foundation</code><br />
+    Cleaned donor records in Python (Pandas, NumPy), classified and explored the data, and delivered a dashboard and campaign reports.
+  </td>
+</tr>
+<tr>
+  <td width="18%" valign="top">
+    <img alt="Record 03" src="https://img.shields.io/badge/RECORD_%2F_03-c49bff?style=flat-square" /><br />
+    <sub><code>Dec 2025 – Jan 2026</code></sub>
+  </td>
+  <td width="82%" valign="top">
+    <strong>Power BI Intern</strong> · <code>AICTE–Microsoft Elevate</code><br />
+    Completed training on Power BI, dashboards and data visualization, with Microsoft Learn modules and project work.
+  </td>
+</tr>
+</table>
+
+---
+
+<!-- 05.A // ACHIEVEMENTS -->
+<p align="left">
+  <img alt="05.A // Achievements" src="https://img.shields.io/badge/05.A-%2F%2F_ACHIEVEMENTS-00e5ff?style=flat-square&amp;labelColor=05040a" />
+  <img alt="05.B // Leadership" src="https://img.shields.io/badge/05.B-%2F%2F_LEADERSHIP-c49bff?style=flat-square&amp;labelColor=05040a" />
+  <img alt="05.C // Education" src="https://img.shields.io/badge/05.C-%2F%2F_EDUCATION-39ff88?style=flat-square&amp;labelColor=05040a" />
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img alt="Recognition Archive" src="https://img.shields.io/badge/RECOGNITION_ARCHIVE-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+
+- `01` **2nd Place** — vConstruct Hackathon 2026 *(individual)*
+- `02` **Finalist** — Meta PyTorch/OpenEnv Hackathon *(Scaler School of Technology)*
+- `03` **Winner** — National Robotics Competition (NRC), IIT Bombay
+
+</td>
+<td width="50%" valign="top">
+
+<img alt="Collaboration Network" src="https://img.shields.io/badge/COLLABORATION_NETWORK-c49bff?style=flat-square&amp;labelColor=0c0e18" />
+
+- `01` **Secretary, S4DS** — Planned VORTEXA and technical events; coordinated teams and faculty
+- `02` **PR Head, ByteMinds Society** — External communication and event promotion
+- `03` **ATL Trainer, Atal Tinkering Labs** — Arduino, electronics, sensors and embedded systems
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<img alt="Academic Record" src="https://img.shields.io/badge/ACADEMIC_RECORD-2023_%E2%80%93_2027-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
+
+**B.E. in Artificial Intelligence and Data Science** — Dr. D. Y. Patil Institute of Technology, Pimpri, Pune &nbsp;·&nbsp; `CGPA: 8.59/10`
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- 06 // OPEN UPLINK -->
 <div align="center">
 
-## `TECH MATRIX // 04`
+<img alt="06 // Open Uplink" src="https://img.shields.io/badge/06-%2F%2F_OPEN_UPLINK-39ff88?style=flat-square&amp;labelColor=05040a" />
+<img alt="Channel available" src="https://img.shields.io/badge/%E2%97%8F-AVAILABLE-0c0e18?style=flat-square&amp;labelColor=39ff88" />
 
-### TOOLS AND TECHNOLOGIES
+## Let's connect.
 
-**PROGRAMMING**
+**Open to full-time opportunities and internships.**
 
-<img alt="Python, C++, JavaScript and TypeScript" src="https://skillicons.dev/icons?i=python,cpp,js,ts&amp;theme=dark" />
+<a href="https://gitrog09.github.io/"><img alt="Enter portfolio" src="https://img.shields.io/badge/ENTER-PORTFOLIO_%E2%86%97-197a42?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-00e5ff?style=for-the-badge&amp;labelColor=0c0e18" /></a>
+<a href="mailto:giteshspatil905@gmail.com"><img alt="Email Gitesh" src="https://img.shields.io/badge/SEND-giteshspatil905%40gmail.com-a855f7?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 
-**FRAMEWORKS AND DEVELOPMENT**
+<br />
 
-<img alt="FastAPI, Flask, React and Vite" src="https://skillicons.dev/icons?i=fastapi,flask,react,vite&amp;theme=dark" />
+<sub><code>DESIGN → IMPLEMENTATION → VALIDATION → IMPROVEMENT</code> &nbsp;·&nbsp; <code>GitROG / OS</code></sub>
 
-**TOOLS AND PLATFORMS**
-
-<img alt="Git, GitHub, VS Code and Azure" src="https://skillicons.dev/icons?i=git,github,vscode,azure&amp;theme=dark" />
-
-`MACHINE LEARNING` · `LLM SYSTEMS` · `NLP` · `DATA ANALYTICS`
-
-</div>
-
----
-
-<div align="center">
-
-## `RECOGNITION // 05`
-
-🥈 **2nd Place** — vConstruct Hackathon 2026  
-🔬 **Finalist** — Meta PyTorch/OpenEnv Hackathon  
-🏆 **Winner** — National Robotics Competition, IIT Bombay
-
----
-
-## `EDUCATION // 06`
-
-**Dr. D. Y. Patil Institute of Technology, Pune**  
-B.E. in Artificial Intelligence and Data Science · 2023–2027  
-`CGPA: 8.59 / 10`
-
----
-
-## `FINAL TRANSMISSION // 07`
-
-### HAVE A PROBLEM WORTH SOLVING?
-
-**Let's turn ideas into practical systems.**
-
-[![Portfolio](https://img.shields.io/badge/ENTER-PORTFOLIO-ff2e3b?style=for-the-badge)](https://gitrog09.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LETS-CONNECT-009bb5?style=for-the-badge)](https://www.linkedin.com/in/gitesh-patil-507431280)
-
-**DESIGN → IMPLEMENTATION → VALIDATION → IMPROVEMENT**
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=140&amp;section=footer&amp;color=0:05040a,25:350813,55:8b102c,80:00a6c7,100:740d20" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=120&amp;section=footer&amp;color=0:05040a,30:350813,55:8b102c,80:06283d,100:05040a" />
 
 </div>
