@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Gitesh Suryakant Patil — AI & Data Science Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:05040a,28:350813,52:8b102c,76:06283d,100:05040a&amp;text=GITESH%20PATIL&amp;fontSize=62&amp;fontColor=f8fafc&amp;fontAlignY=37&amp;desc=GitROG%20%2F%20OS%20%E2%80%94%20AI%20%26%20DATA%20SCIENCE%20ENGINEER&amp;descSize=16&amp;descAlignY=58&amp;animation=fadeIn" />
+<img width="100%" alt="Gitesh Suryakant Patil — AI and Data Science Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;height=230&amp;color=0:05040a,28:350813,52:8b102c,76:06283d,100:05040a&amp;text=GITESH%20PATIL&amp;fontSize=62&amp;fontColor=f8fafc&amp;fontAlignY=37&amp;desc=GitROG%20%2F%20OS%20%E2%80%94%20AI%20AND%20DATA%20SCIENCE%20ENGINEER&amp;descSize=16&amp;descAlignY=58&amp;animation=fadeIn" />
 
 <br />
 
@@ -13,13 +13,13 @@
 <img alt="System online — portfolio interface" src="https://img.shields.io/badge/SYSTEM_ONLINE-%2F%2F_PORTFOLIO_INTERFACE-39ff88?style=flat-square&amp;labelColor=0c0e18" />
 <img alt="Location Pune, India" src="https://img.shields.io/badge/LOC-PUNE%2C_INDIA-00e5ff?style=flat-square&amp;labelColor=0c0e18" />
 
-<br /><br />
+<br />
 
 <a href="https://gitrog09.github.io/">
-  <img alt="IDENTITY.EXE — AI and Data Science Engineer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=2800&amp;pause=900&amp;color=00E5FF&amp;background=0C0E18&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=44&amp;lines=%3E+IDENTITY.EXE+%7C+AI+%26+Data+Science+Engineer;%3E+Machine+Learning+%C2%B7+LLM+Systems+%C2%B7+Applied+AI;%3E+Think+%E2%86%92+Build+%E2%86%92+Validate+%E2%86%92+Evolve" />
+  <img alt="IDENTITY.EXE — AI and Data Science Engineer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=16&amp;duration=2800&amp;pause=900&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=%3E+IDENTITY.EXE+%7C+AI+%26+Data+Science+Engineer;%3E+Machine+Learning+%C2%B7+LLM+Systems+%C2%B7+Applied+AI;%3E+Think+%E2%86%92+Build+%E2%86%92+Validate+%E2%86%92+Evolve" />
 </a>
 
-<br /><br />
+<br />
 
 <a href="https://gitrog09.github.io/"><img alt="Explore portfolio" src="https://img.shields.io/badge/EXPLORE-PORTFOLIO_%E2%86%97-ff2e3b?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 <a href="https://gitrog09.github.io/Gitesh_Patil_Resume.pdf"><img alt="Download resume" src="https://img.shields.io/badge/DOWNLOAD-RESUME_%E2%86%93-00e5ff?style=for-the-badge&amp;labelColor=0c0e18" /></a>
