@@ -173,7 +173,7 @@ status: Open to internships and full-time opportunities
 <h3><a href="https://gitrog09.github.io/work/medha/">MEDHA</a></h3>
 <sub><strong>MULTI-AGENT INTELLIGENCE SYSTEM</strong></sub>
 
-A multi-agent framework for coordinating specialists and reviewing evidence with explicit uncertainty.
+A modular AI execution framework that coordinates task planning, specialist execution, evidence tracking, and output verification using a multi-provider LLM architecture.
 
 <sub><code>SYSTEM / FLOW</code><br />Task &amp; sources → Planner &amp; scheduler → Specialists &amp; evidence → Review &amp; synthesis</sub>
 
