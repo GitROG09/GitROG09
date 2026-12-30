@@ -153,12 +153,13 @@ status: Open to internships and full-time opportunities
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitROG09&layout=compact&theme=transparent&hide_border=true" />
 
 </div>
+
 ---
 
 <!-- 04 // PROJECT VAULT -->
 <p align="left">
   <img alt="04 // Project Vault" src="https://img.shields.io/badge/04-%2F%2F_PROJECT_VAULT-0e3a4a?style=flat-square&amp;labelColor=0c0e18" />
-  <img alt="04 Modules" src="https://img.shields.io/badge/04-MODULES-4a2808?style=flat-square&amp;labelColor=0c0e18" />
+  <img alt="05 Modules" src="https://img.shields.io/badge/05-MODULES-4a2808?style=flat-square&amp;labelColor=0c0e18" />
   <img alt="Status active" src="https://img.shields.io/badge/%E2%97%8F-ACTIVE-0c0e18?style=flat-square&amp;labelColor=14532d" />
 </p>
 
@@ -259,7 +260,7 @@ A machine learning-based system that classifies construction drawing PDFs into s
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 <img alt="Project 05 — Build" src="https://img.shields.io/badge/PROJECT_%2F_05-%E2%97%8F_BUILD-5b21b6?style=flat-square&labelColor=0c0e18" />
 
@@ -279,9 +280,6 @@ Career Goal → Skill Roadmap → Gap Analysis → Interview & Resume Preparatio
 <br />
 
 <a href="https://github.com/GitROG09/Pathwise"><img alt="Pathwise GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&labelColor=0c0e18" /></a>
-
-</td>
-<td width="50%" valign="top">
 
 </td>
 </tr>
