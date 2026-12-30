@@ -195,7 +195,7 @@ A modular AI execution framework that coordinates task planning, specialist exec
 <h3><a href="https://gitrog09.github.io/work/construction-document-redaction/">Construction Document Redaction</a></h3>
 <sub><strong>VCONSTRUCT INTERNSHIP PROJECT</strong></sub>
 
-A local workspace for redacting construction PDFs while aiming to retain technical content, with verification and human-review support.
+A Python-based document redaction system for construction PDFs, combining AI-assisted entity detection, pseudonymization, visual verification, and human-review workflows while preserving technical drawing content.
 
 <sub><code>SYSTEM / FLOW</code><br />Documents &amp; drawings → Redaction &amp; pseudonymization → Verification &amp; review → Outputs &amp; quarantine</sub>
 
@@ -219,7 +219,7 @@ A local workspace for redacting construction PDFs while aiming to retain technic
 <h3><a href="https://gitrog09.github.io/work/recruitiq/">RecruitIQ</a></h3>
 <sub><strong>AI HIRING INTELLIGENCE PLATFORM</strong></sub>
 
-An explainable hybrid ranking engine scoring candidates across six dimensions with adjustable weights and score breakdowns.
+An AI-powered recruitment platform that evaluates resumes against job requirements using a six-dimensional scoring engine, explainable candidate rankings, and interactive analytics.
 
 <sub><code>SYSTEM / FLOW</code><br />Uploads → Six scoring dimensions → Weighted ranking → Dashboard &amp; export</sub>
 
@@ -241,7 +241,7 @@ An explainable hybrid ranking engine scoring candidates across six dimensions wi
 <h3><a href="https://gitrog09.github.io/work/construction-drawing-classifier/">Construction Drawing Classifier</a></h3>
 <sub><strong>VCONSTRUCT HACKATHON 2026 · 2ND PLACE</strong></sub>
 
-Classifies construction drawing PDFs into six disciplines using rules and a trained model, and applies pattern-based redactions.
+A machine learning-based system that classifies construction drawing PDFs into six engineering disciplines using rule-based and model-driven predictions, with confidence scoring and automated pattern-based redaction.
 
 <sub><code>SYSTEM / FLOW</code><br />Drawing PDFs → Classification → Six disciplines &amp; confidence → Redaction</sub>
 
@@ -257,6 +257,35 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img alt="Project 05 — Build" src="https://img.shields.io/badge/PROJECT_%2F_05-%E2%97%8F_BUILD-5b21b6?style=flat-square&labelColor=0c0e18" />
+
+<h3><a href="https://github.com/GitROG09/Pathwise">Pathwise</a></h3>
+<sub><strong>AI CAREER PLANNING PLATFORM</strong></sub>
+
+A career-planning platform featuring prerequisite-aware learning roadmaps, skill-gap analysis, role recommendations, interview preparation, and AI-assisted resume feedback.
+
+<sub><code>SYSTEM / FLOW</code><br />
+Career Goal → Skill Roadmap → Gap Analysis → Interview & Resume Preparation</sub>
+
+<img alt="Python" src="https://img.shields.io/badge/%E2%96%AA-PYTHON-0c0e18?style=flat-square&labelColor=5b21b6" />
+<img alt="FastAPI" src="https://img.shields.io/badge/%E2%96%AA-FASTAPI-0c0e18?style=flat-square&labelColor=5b21b6" />
+<img alt="SQLite" src="https://img.shields.io/badge/%E2%96%AA-SQLITE-0c0e18?style=flat-square&labelColor=5b21b6" />
+<img alt="Gemini API" src="https://img.shields.io/badge/%E2%96%AA-GEMINI_API-0c0e18?style=flat-square&labelColor=5b21b6" />
+
+<br />
+
+<a href="https://github.com/GitROG09/Pathwise"><img alt="Pathwise GitHub" src="https://img.shields.io/badge/GITHUB-%E2%86%97-1e293b?style=flat-square&labelColor=0c0e18" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+
 </table>
 
 <div align="center">
@@ -281,7 +310,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
   </td>
   <td width="82%" valign="top">
     <strong>Project Intern (ML Developer)</strong> · <code>vConstruct Private Limited</code><br />
-    Wrote Python workflows for construction-document redaction using Azure OpenAI, PyMuPDF and optional OCR, with verification, pseudonymization, batch processing and quarantine review support.
+    Developed Python-based workflows for construction document redaction using Azure OpenAI and PyMuPDF. Implemented entity detection, pseudonymization, PDF redaction, verification checks, batch processing, and quarantine workflows for human review.
   </td>
 </tr>
 <tr>
@@ -291,7 +320,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
   </td>
   <td width="82%" valign="top">
     <strong>Data Analyst</strong> · <code>Blood Warriors Foundation</code><br />
-    Cleaned donor records in Python (Pandas, NumPy), classified and explored the data, and delivered a dashboard and campaign reports.
+    Cleaned and analyzed donor records using Python, Pandas, and NumPy. Performed data exploration and classification, and developed dashboards and campaign reports to support data-driven decisions.
   </td>
 </tr>
 <tr>
@@ -301,7 +330,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
   </td>
   <td width="82%" valign="top">
     <strong>Power BI Intern</strong> · <code>AICTE–Microsoft Elevate</code><br />
-    Completed training on Power BI, dashboards and data visualization, with Microsoft Learn modules and project work.
+    Completed industry-oriented training in Power BI, data modeling, dashboard development, and data visualization. Applied concepts through Microsoft Learn modules and hands-on project work.
   </td>
 </tr>
 </table>
@@ -357,7 +386,7 @@ Classifies construction drawing PDFs into six disciplines using rules and a trai
 
 ## Let's connect.
 
-**Open to full-time opportunities and internships.**
+**Open to Data Analyst, AI/ML Engineer, and Python Developer internships and entry-level opportunities.**
 
 <a href="https://gitrog09.github.io/"><img alt="Enter portfolio" src="https://img.shields.io/badge/ENTER-PORTFOLIO_%E2%86%97-197a42?style=for-the-badge&amp;labelColor=0c0e18" /></a>
 <a href="https://www.linkedin.com/in/gitesh-patil-507431280"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN_%E2%86%97-0e5f76?style=for-the-badge&amp;labelColor=0c0e18" /></a>
