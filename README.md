@@ -38,7 +38,7 @@
 
 ## Beyond writing code.
 
-> I believe good engineering is not just about making something work. It is about understanding why it works, knowing where it can fail and making it better.
+> AI & Data Science Engineer focused on building practical machine learning applications, intelligent automation systems, and data-driven products. I enjoy turning complex problems into tested, usable software.
 
 <table>
 <tr>
@@ -78,10 +78,11 @@ location: Pune, Maharashtra, India
 education: B.E. Artificial Intelligence and Data Science (2023–2027)
 focus:
   - Applied AI and Machine Learning
-  - LLM Applications and Multi-Agent Systems
+  - LLM Applications and Intelligent Automation
   - Data Science and Analytics
-cycle: Design → Implementation → Validation → Improvement
-status: Open to full-time opportunities and internships
+  - Computer Vision
+cycle: Problem Solving → Engineering → Validation → Improvement
+status: Open to internships and full-time opportunities
 ```
 
 ---
@@ -135,6 +136,23 @@ status: Open to full-time opportunities and internships
   <img alt="Languages, frameworks and developer tools" src="https://skillicons.dev/icons?i=python,cpp,js,ts,fastapi,flask,react,vite,git,github,docker,azure,vscode&amp;theme=dark" />
 </div>
 
+---
+
+<!-- 03.A // GITHUB ACTIVITY -->
+
+<p align="left">
+  <img alt="GitHub Activity" src="https://img.shields.io/badge/03.A-%2F%2F_GITHUB_ACTIVITY-0e3a4a?style=flat-square&labelColor=0c0e18" />
+</p>
+
+## Development activity.
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GitROG09&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitROG09&layout=compact&theme=transparent&hide_border=true" />
+
+</div>
 ---
 
 <!-- 04 // PROJECT VAULT -->
