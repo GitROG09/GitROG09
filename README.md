@@ -101,13 +101,13 @@ status: Open to internships and full-time opportunities
   <img alt="Capability 01 — Programming" src="https://img.shields.io/badge/CAPABILITY_%2F_01-0e3a4a?style=flat-square" />
   <br />
   <strong>Programming</strong><br /><br />
-  <code>Python</code> <code>C++</code> <code>JavaScript</code> <code>SQL (Basics)</code>
+  <code>Python</code> <code>C++</code> <code>JavaScript</code> <code>SQL </code>
 </td>
 <td width="33%" valign="top">
   <img alt="Capability 02 — AI and Intelligent Systems" src="https://img.shields.io/badge/CAPABILITY_%2F_02-2e1f54?style=flat-square" />
   <br />
   <strong>AI &amp; Intelligent Systems</strong><br /><br />
-  <code>Machine Learning</code> <code>LLM APIs</code> <code>Generative AI</code> <code>NLP</code> <code>NER</code> <code>Sentence Transformers</code> <code>Multi-Agent Systems</code> <code>MCP</code>
+<code>Machine Learning</code> <code>LLM APIs</code> <code>Generative AI</code> <code>NLP</code> <code>NER</code> <code>Sentence Transformers</code> <code>MCP</code> <code>Computer Vision</code> <code>OpenCV</code>
 </td>
 <td width="33%" valign="top">
   <img alt="Capability 03 — Data and Analytics" src="https://img.shields.io/badge/CAPABILITY_%2F_03-4a2808?style=flat-square" />
